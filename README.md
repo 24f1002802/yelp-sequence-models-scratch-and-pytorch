@@ -5,6 +5,7 @@
 - **Name:** Shubham Yadav
 - **Education:** IIT Madras — BS in Data Science and Applications
 - **LinkedIn:** [linkedin.com/in/shubham-yadav-402483345](https://www.linkedin.com/in/shubham-yadav-402483345)
+- **Live Demo:** [Yelp Sequence Models: Scratch vs PyTorch · Streamlit](https://yelp-sequence-models-scratch-and-pytorch.streamlit.app/)
 
 ---
 
@@ -12,7 +13,7 @@ A controlled, reproducible benchmark comparing four foundational sequence archit
 
 - **Dataset:** [Yelp Reviews for SA Fine-Grained 5 Classes CSV (Kaggle)](https://www.kaggle.com/datasets/yacharki/yelp-reviews-for-sa-finegrained-5-classes-csv)
 - **Models Compared:** Vanilla Elman **RNN**, **LSTM**, **GRU**, and Pre-LN **Transformer Encoder**
-- **Interactive App:** `app.py` (Benchmark Dashboard + Live `1★–5★` Predictor)
+- **Interactive App:** [yelp-sequence-models-scratch-and-pytorch.streamlit.app](https://yelp-sequence-models-scratch-and-pytorch.streamlit.app/) (`app.py` — Benchmark Dashboard + Live `1★–5★` Predictor)
 
 ---
 
