@@ -166,6 +166,20 @@ with st.sidebar:
     st.markdown("**Dataset:** [Yelp Reviews 5-Class (Kaggle)](https://www.kaggle.com/datasets/yacharki/yelp-reviews-for-sa-finegrained-5-classes-csv)  \n650k train+val / 50k test")
     st.markdown("**Vocab:** 30,000 tokens (train-only)")
     st.markdown("**Config:** `d=128`, `layers=2`, `heads=4`, `dropout=0.3`, `max_seq_len=256`, `batch_size=256`")
+    st.divider()
+    st.markdown("**Research Report (PDF)**")
+    st.markdown(
+        "[View Report ↗](https://github.com/24f1002802/yelp-sequence-models-scratch-and-pytorch/blob/main/report/Yelp_Sequence_Models_Report.pdf)"
+    )
+    report_pdf_path = Path("report/Yelp_Sequence_Models_Report.pdf")
+    if report_pdf_path.exists():
+        st.download_button(
+            label="Download Report (PDF)",
+            data=report_pdf_path.read_bytes(),
+            file_name="Yelp_Sequence_Models_Report.pdf",
+            mime="application/pdf",
+            use_container_width=True,
+        )
 
 st.markdown(
     """
